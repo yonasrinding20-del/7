@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descriptive Text - Ekosistem (Fase E)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+        h1, h2, h3, h4, button {
+            font-family: 'Poppins', sans-serif;
+        }
+        /* Custom scrollbar for left content panel */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(16, 185, 129, 0.3);
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: rgba(16, 185, 129, 0.5);
+        }
+        /* Lock aspect ratio container helper for 16:9 on desktops */
+        @media (min-width: 1024px) {
+            .ratio-16-9-container {
+                aspect-ratio: 16 / 9;
+                max-height: calc(100vh - 40px);
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-2 sm:p-4 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-emerald-950 via-slate-900 to-slate-950">
+
+    <!-- Main interactive container with responsive 16:9 wrapper -->
+    <div class="ratio-16-9-container w-full max-w-7xl bg-slate-900/95 border border-emerald-500/20 rounded-2xl shadow-2xl shadow-emerald-950/50 overflow-hidden flex flex-col lg:flex-row backdrop-blur-md">
+        
+        <!-- LEFT HALF (50%): Interactive Materials & Evaluation Panel -->
+        <div class="w-full lg:w-1/2 flex flex-col border-b lg:border-b-0 lg:border-r border-slate-800 h-[600px] lg:h-auto overflow-hidden">
+            
+            <!-- Header Section with Title and Nav Tabs -->
+            <div class="p-4 sm:p-5 bg-slate-950/80 border-b border-slate-800 flex flex-col gap-3 shrink-0">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <div class="p-2 bg-emerald-500/10 rounded-lg text-emerald-400">
+                            <i class="fa-solid fa-leaf text-xl"></i>
+                        </div>
+                        <div>
+                            <span class="text-[10px] tracking-wider font-semibold text-emerald-400 uppercase">Interactive Learning Media</span>
+                            <h1 class="text-base sm:text-lg font-bold text-white leading-tight">Descriptive Text: Ecosystems</h1>
+                        </div>
+                    </div>
+                    <div class="hidden sm:block text-right">
+                        <span class="px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">
+                            Kelas X SMA • Fase E
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Tabs Menu -->
+                <div class="flex bg-slate-900 p-1 rounded-xl border border-slate-800 text-xs sm:text-sm">
+                    <button onclick="switchTab('tujuan')" id="tab-tujuan" class="flex-1 py-2 px-3 rounded-lg text-emerald-400 bg-emerald-950/40 border border-emerald-500/20 font-medium transition-all duration-200 flex items-center justify-center gap-1.5">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <span>Tujuan</span>
+                    </button>
+                    <button onclick="switchTab('materi')" id="tab-materi" class="flex-1 py-2 px-3 rounded-lg text-slate-400 hover:text-slate-200 font-medium transition-all duration-200 flex items-center justify-center gap-1.5">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>Materi</span>
+                    </button>
+                    <button onclick="switchTab('evaluasi')" id="tab-evaluasi" class="flex-1 py-2 px-3 rounded-lg text-slate-400 hover:text-slate-200 font-medium transition-all duration-200 flex items-center justify-center gap-1.5">
+                        <i class="fa-solid fa-square-poll-vertical"></i>
+                        <span>Evaluasi</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Content Area with dynamic tab views -->
+            <div class="flex-1 overflow-y-auto p-4 sm:p-6 custom-scrollbar">
+                
+                <!-- TAB 1: TUJUAN PEMBELAJARAN -->
+                <div id="content-tujuan" class="space-y-6 transition-all duration-300">
+                    <div class="space-y-3">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold border border-emerald-500/20">
+                            <i class="fa-solid fa-circle-check"></i> Alur Tujuan Pembelajaran
+                        </div>
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-100">Apa yang akan kamu pelajari hari ini?</h2>
+                        <p class="text-sm text-slate-400 leading-relaxed">Melalui modul interaktif yang terintegrasi dengan visualisasi 3D/AR di sebelah kanan, kamu diharapkan dapat mencapai kompetensi penting berikut:</p>
+                    </div>
+
+                    <div class="grid gap-4">
+                        <div class="flex gap-4 p-4 rounded-xl bg-slate-950/40 border border-slate-800 hover:border-emerald-500/20 transition-all duration-300">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0">
+                                <span class="font-bold text-sm">01</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-slate-200 text-sm sm:text-base">Menganalisis Struktur Teks</h3>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">Peserta didik mampu mengidentifikasi dan menganalisis fungsi sosial, struktur teks (identification & description), serta unsur kebahasaan pada Descriptive Text terkait ekosistem alami.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 p-4 rounded-xl bg-slate-950/40 border border-slate-800 hover:border-emerald-500/20 transition-all duration-300">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0">
+                                <span class="font-bold text-sm">02</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-slate-200 text-sm sm:text-base">Menyusun Deskripsi Mandiri</h3>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">Peserta didik mampu menyusun draf tulisan deskriptif terstruktur secara kreatif dan akurat mengenai berbagai unsur biotik dan abiotik dalam ekosistem.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 p-4 rounded-xl bg-slate-950/40 border border-slate-800 hover:border-emerald-500/20 transition-all duration-300">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0">
+                                <span class="font-bold text-sm">03</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-slate-200 text-sm sm:text-base">Interaksi Visual Spasial</h3>
+                                <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">Peserta didik mampu mengaitkan informasi tekstual dengan pemodelan 3D interaktif guna memahami ekosistem secara menyeluruh.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Guide Callout -->
+                    <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/20 flex gap-3">
+                        <i class="fa-solid fa-circle-info text-amber-400 text-lg shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-semibold text-amber-300 text-xs">Petunjuk Penggunaan:</h4>
+                            <p class="text-xs text-slate-400 mt-1 leading-relaxed">Gunakan menu di atas untuk menavigasi materi dan kuis evaluasi. Di sebelah kanan, silakan gunakan tetikus (mouse) atau gestur sentuh untuk mengeksplorasi simulasi ekosistem 3D Assemblr.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: URAIAN MATERI -->
+                <div id="content-materi" class="hidden space-y-6 transition-all duration-300">
+                    <div class="space-y-3">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold border border-emerald-500/20">
+                            <i class="fa-solid fa-graduation-cap"></i> Reading Comprehension
+                        </div>
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-100">Descriptive Text: Ecosystems</h2>
+                        <p class="text-sm text-slate-400 leading-relaxed">Mari belajar bagaimana mendeskripsikan sebuah tempat, objek, atau ekosistem alam dengan struktur penulisan bahasa Inggris yang baik dan benar!</p>
+                    </div>
+
+                    <!-- Materi Core Blocks -->
+                    <div class="space-y-5">
+                        <!-- 1. Definition -->
+                        <div class="bg-slate-950/40 border border-slate-800 rounded-xl p-4 sm:p-5">
+                            <h3 class="text-emerald-400 font-bold text-sm sm:text-base flex items-center gap-2 mb-2">
+                                <span class="w-1.5 h-4 bg-emerald-400 rounded"></span> Definition
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                <strong>Descriptive text</strong> is a text which says what a person, animal, or a thing is like. Its purpose is to describe and reveal a particular person, place, or thing.
+                            </p>
+                        </div>
+
+                        <!-- 2. Generic Structure -->
+                        <div class="bg-slate-950/40 border border-slate-800 rounded-xl p-4 sm:p-5 space-y-3">
+                            <h3 class="text-emerald-400 font-bold text-sm sm:text-base flex items-center gap-2 mb-2">
+                                <span class="w-1.5 h-4 bg-emerald-400 rounded"></span> Generic Structure
+                            </h3>
+                            <div class="grid gap-3 text-xs sm:text-sm">
+                                <div class="p-3 bg-slate-900/60 rounded-lg border border-slate-800/80">
+                                    <span class="font-bold text-emerald-300 text-xs">1. Identification</span>
+                                    <p class="text-slate-400 text-xs mt-1">Identifies the phenomenon or object to be described. (e.g., introducing a specific rainforest, marine eco-system, or wetland).</p>
+                                </div>
+                                <div class="p-3 bg-slate-900/60 rounded-lg border border-slate-800/80">
+                                    <span class="font-bold text-emerald-300 text-xs">2. Description</span>
+                                    <p class="text-slate-400 text-xs mt-1">Describes parts, qualities, characteristics, features, or behaviors of the object. (e.g., describing biotic components like producers and decomposers, and abiotic components like sunlight and minerals).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Language Features -->
+                        <div class="bg-slate-950/40 border border-slate-800 rounded-xl p-4 sm:p-5">
+                            <h3 class="text-emerald-400 font-bold text-sm sm:text-base flex items-center gap-2 mb-3">
+                                <span class="w-1.5 h-4 bg-emerald-400 rounded"></span> Language Features
+                            </h3>
+                            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-chevron-right text-emerald-400 text-xs mt-1"></i>
+                                    <span><strong>Specific Participant:</strong> Focuses on a specific object (e.g., <em>The Amazon Rainforest</em>, <em>Our Coral Reef</em>).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-chevron-right text-emerald-400 text-xs mt-1"></i>
+                                    <span><strong>Adjectives:</strong> Used to add details to noun phrases (e.g., <em>dense canopy, diverse species, nutrient-rich soil</em>).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-chevron-right text-emerald-400 text-xs mt-1"></i>
+                                    <span><strong>Simple Present Tense:</strong> Because it states general facts or conditions of the object (e.g., <em>Plants convert sunlight into chemical energy</em>).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-chevron-right text-emerald-400 text-xs mt-1"></i>
+                                    <span><strong>Relating Verbs:</strong> Classifying and identifying relationships (e.g., <em>is, are, has, consist of</em>).</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: EVALUASI KUIS (10 PG SOAL) -->
+                <div id="content-evaluasi" class="hidden space-y-6 transition-all duration-300">
+                    <!-- Quiz Intro Screen -->
+                    <div id="quiz-intro" class="space-y-6 text-center py-6">
+                        <div class="w-16 h-16 bg-emerald-500/10 text-emerald-400 rounded-full flex items-center justify-center mx-auto border border-emerald-500/20">
+                            <i class="fa-solid fa-clipboard-question text-3xl"></i>
+                        </div>
+                        <div class="space-y-2 max-w-sm mx-auto">
+                            <h3 class="text-xl font-bold text-slate-100">Quiz Evaluasi</h3>
+                            <p class="text-xs sm:text-sm text-slate-400">Uji pemahamanmu mengenai Descriptive Text bertema ekosistem. Terdapat 10 soal pilihan ganda (A-E) untuk diselesaikan.</p>
+                        </div>
+                        <div class="grid grid-cols-2 gap-3 max-w-xs mx-auto text-xs bg-slate-950/40 p-3 rounded-lg border border-slate-800">
+                            <div>
+                                <span class="block text-slate-500 font-medium">Jumlah Soal</span>
+                                <span class="block text-emerald-400 font-bold text-base mt-0.5">10 PG</span>
+                            </div>
+                            <div>
+                                <span class="block text-slate-500 font-medium">Nilai Minimum</span>
+                                <span class="block text-emerald-400 font-bold text-base mt-0.5">75%</span>
+                            </div>
+                        </div>
+                        <button onclick="startQuiz()" class="px-6 py-2.5 bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-slate-950 font-semibold rounded-xl transition-all duration-200 shadow-lg shadow-emerald-500/25 inline-flex items-center gap-2">
+                            Mulai Kuis Sekarang <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Active Quiz Screen -->
+                    <div id="quiz-active" class="hidden space-y-5">
+                        <!-- Progress Header -->
+                        <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+                            <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wider" id="question-index-label">Pertanyaan 1 Dari 10</span>
+                            <span class="px-2 py-0.5 text-[11px] rounded bg-slate-800 text-slate-300 border border-slate-700 font-medium" id="category-badge">Reading Comprehension</span>
+                        </div>
+
+                        <!-- Progress Bar -->
+                        <div class="w-full bg-slate-950 rounded-full h-1.5 overflow-hidden">
+                            <div id="quiz-progress-bar" class="bg-gradient-to-r from-emerald-500 to-teal-400 h-1.5 transition-all duration-300" style="width: 10%;"></div>
+                        </div>
+
+                        <!-- Question Box -->
+                        <div class="p-4 bg-slate-950/40 border border-slate-800 rounded-xl">
+                            <p class="text-sm sm:text-base font-semibold text-slate-200 leading-relaxed" id="question-text">
+                                Loading question text...
+                            </p>
+                        </div>
+
+                        <!-- Options (A-E) -->
+                        <div class="space-y-2.5" id="options-container">
+                            <!-- Dynamic populated options -->
+                        </div>
+
+                        <!-- Control Buttons -->
+                        <div class="flex justify-between items-center pt-4 border-t border-slate-800">
+                            <button onclick="prevQuestion()" id="btn-prev" class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 font-medium rounded-xl transition-all text-xs flex items-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
+                                <i class="fa-solid fa-chevron-left"></i> Kembali
+                            </button>
+                            <button onclick="nextQuestion()" id="btn-next" class="px-4 py-2 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-semibold rounded-xl transition-all text-xs flex items-center gap-1.5">
+                                <span id="btn-next-text">Lanjut</span> <i class="fa-solid fa-chevron-right" id="btn-next-icon"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quiz Score Screen -->
+                    <div id="quiz-result" class="hidden space-y-6 text-center py-6">
+                        <div class="w-24 h-24 mx-auto relative flex items-center justify-center">
+                            <svg class="w-full h-full transform -rotate-90">
+                                <circle cx="48" cy="48" r="40" stroke="currentColor" class="text-slate-800" stroke-width="8" fill="transparent" />
+                                <circle cx="48" cy="48" r="40" stroke="currentColor" class="text-emerald-400" stroke-width="8" stroke-dasharray="251.2" id="result-svg-dash" fill="transparent" />
+                            </svg>
+                            <span class="absolute font-bold text-xl sm:text-2xl text-white" id="result-score-percent">0%</span>
+                        </div>
+
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-slate-100" id="result-title">Hasil Evaluasi Belajar</h3>
+                            <p class="text-xs sm:text-sm text-slate-400 max-w-sm mx-auto" id="result-feedback">
+                                Hebat! Kamu sudah menyelesaikan evaluasi dengan baik. Terus pertahankan semangat belajarmu.
+                            </p>
+                        </div>
+
+                        <!-- Detailed stats panel -->
+                        <div class="grid grid-cols-3 gap-2 bg-slate-950/50 p-3 rounded-xl border border-slate-800 max-w-md mx-auto text-xs">
+                            <div class="border-r border-slate-800">
+                                <span class="block text-slate-500 mb-0.5">Benar</span>
+                                <span class="block text-emerald-400 font-bold text-lg" id="stat-correct">0</span>
+                            </div>
+                            <div class="border-r border-slate-800">
+                                <span class="block text-slate-500 mb-0.5">Salah</span>
+                                <span class="block text-red-400 font-bold text-lg" id="stat-wrong">0</span>
+                            </div>
+                            <div>
+                                <span class="block text-slate-500 mb-0.5">Kelulusan</span>
+                                <span class="block font-bold text-lg" id="stat-status">-</span>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-2 justify-center pt-2">
+                            <button onclick="retryQuiz()" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 font-semibold rounded-xl transition-all text-xs inline-flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-arrow-rotate-left"></i> Ulangi Kuis
+                            </button>
+                            <button onclick="switchTab('materi')" class="px-5 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-semibold rounded-xl transition-all text-xs inline-flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-book-open"></i> Pelajari Materi Kembali
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer Branding Panel -->
+            <div class="p-3 bg-slate-950/40 border-t border-slate-800/80 flex justify-between items-center shrink-0 text-[10px] sm:text-xs text-slate-500">
+                <div class="flex items-center gap-1">
+                    <span class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse"></span>
+                    <span>Sistem Integrasi Assemblr Edu v1.2</span>
+                </div>
+                <span>© SMA Fase E • Kelas X</span>
+            </div>
+
+        </div>
+
+        <!-- RIGHT HALF (50%): 3D/AR Assemblr Viewer Screen -->
+        <div class="w-full lg:w-1/2 bg-slate-950 flex flex-col h-[400px] lg:h-auto min-h-[350px] lg:min-h-0 relative">
+            
+            <!-- Floating IFrame Overlay Label (Educational helper context) -->
+            <div class="absolute top-3 left-3 z-10 bg-slate-900/90 border border-slate-700/60 rounded-xl py-2 px-3 flex items-center gap-2 max-w-[85%] backdrop-blur shadow-lg">
+                <div class="w-2.5 h-2.5 bg-sky-400 rounded-full animate-pulse shrink-0"></div>
+                <div class="overflow-hidden">
+                    <p class="text-[10px] font-bold text-slate-300 uppercase leading-none tracking-wider">Visualisasi 3D Interaktif</p>
+                    <p class="text-xs text-slate-400 font-medium truncate mt-0.5">Ecosystem Simulation (Assemblr Edu)</p>
+                </div>
+            </div>
+
+            <!-- Reload Iframe Utility Button -->
+            <button onclick="reloadIframe()" class="absolute top-3 right-3 z-10 p-2.5 bg-slate-900/90 hover:bg-slate-800 border border-slate-700/60 text-slate-300 hover:text-white rounded-xl backdrop-blur shadow-lg transition-all duration-200 active:scale-95" title="Muat Ulang Visualisasi 3D">
+                <i class="fa-solid fa-arrows-rotate text-sm"></i>
+            </button>
+
+            <!-- Iframe Container Wrapper -->
+            <div class="w-full h-full relative overflow-hidden flex-1 bg-slate-950">
+                <iframe id="assemblr-iframe" src='https://viewer.assemblrworld.com/Embed/-d6FbQmREgL2P8Hdy3uk' 
+                        allow="camera; microphone; gyroscope; accelerometer; magnetometer; xr-spatial-tracking; fullscreen" 
+                        allowFullScreen 
+                        style="width: 100%; height: 100%; border: none; background: #000;"
+                        class="absolute inset-0">
+                </iframe>
+            </div>
+
+            <!-- Bottom AR instructional assistance -->
+            <div class="p-3 bg-slate-900/75 border-t border-slate-800/80 text-[11px] text-slate-400 flex items-center justify-between z-10">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-cube text-emerald-400"></i>
+                    <span>Eksplorasi ekosistem menggunakan tetikus (drag/zoom) atau AR kamera ponsel.</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Tab system variables
+        let activeTab = 'tujuan';
+        
+        // Quiz core variables and state
+        let currentQuestion = 0;
+        let selectedAnswers = Array(10).fill(null);
+        let quizActive = false;
+
+        // 10 Descriptive Text & Ecosystem Questions Data
+        const questions = [
+            {
+                question: "What is the primary communicative purpose of a descriptive text?",
+                options: [
+                    "A. To tell a chronological sequence of events.",
+                    "B. To persuade readers to conserve rainforests immediately.",
+                    "C. To explain the step-by-step processes of photosynthesis.",
+                    "D. To describe a specific person, place, or thing in detail.",
+                    "E. To evaluate the performance of conservation programs."
+                ],
+                correctAnswer: 3, // Index D (0-based: 3)
+                category: "Social Function"
+            },
+            {
+                question: "Which of the following sentences correctly utilizes the Simple Present Tense for ecosystem descriptions?",
+                options: [
+                    "A. The tropical rainforest looked extremely beautiful last season.",
+                    "B. Coral reefs provide essential shelter for diverse marine species.",
+                    "C. Intense pollution will damage the river system eventually.",
+                    "D. Many wild animals are leaving the burned forest yesterday.",
+                    "E. The community has planted many trees around the swamp."
+                ],
+                correctAnswer: 1, // Index B (0-based: 1)
+                category: "Language Feature"
+            },
+            {
+                question: "\"The Amazon rainforest is immensely diverse and harbors millions of species.\" What is the closest meaning of 'immensely'?",
+                options: [
+                    "A. Partially",
+                    "B. Poorly",
+                    "C. Vastly / Extremely",
+                    "D. Artificially",
+                    "E. Insignificantly"
+                ],
+                correctAnswer: 2, // Index C (0-based: 2)
+                category: "Vocabulary"
+            },
+            {
+                question: "What structural element is traditionally found in the first section of a descriptive text?",
+                options: [
+                    "A. Orientation",
+                    "B. Identification",
+                    "C. Reorientation",
+                    "D. Resolution",
+                    "E. Recommendation"
+                ],
+                correctAnswer: 1, // Index B (0-based: 1)
+                category: "Generic Structure"
+            },
+            {
+                question: "Which lexical item serves as a highly fitting adjective to describe a stable, thriving ecosystem?",
+                options: [
+                    "A. Biodiverse",
+                    "B. Degraded",
+                    "C. Desolate",
+                    "D. Fragmented",
+                    "E. Artificial"
+                ],
+                correctAnswer: 0, // Index A (0-based: 0)
+                category: "Language Feature"
+            },
+            {
+                question: "Read this sentence: \"The savanna is characterized by wide-open rolling grasslands with scattered hardy shrubs.\" What part of the generic structure is this sentence part of?",
+                options: [
+                    "A. Resolution",
+                    "B. Identification",
+                    "C. Reorientation",
+                    "D. Description",
+                    "E. Evaluation"
+                ],
+                correctAnswer: 3, // Index D (0-based: 3)
+                category: "Generic Structure"
+            },
+            {
+                question: "Complete the following statement with correct grammar: \"Mangrove forests _______ a crucial buffer zone protecting coastal borders from heavy erosion.\"",
+                options: [
+                    "A. plays",
+                    "B. play",
+                    "C. playing",
+                    "D. played",
+                    "E. has played"
+                ],
+                correctAnswer: 1, // Index B (0-based: 1)
+                category: "Language Feature"
+            },
+            {
+                question: "Which biological organisms are typically characterized in detail within a descriptive text about a desert ecosystem?",
+                options: [
+                    "A. Whales and polar bears",
+                    "B. Mosses and conifers",
+                    "C. Cacti and camels",
+                    "D. Orchids and primates",
+                    "E. Sea urchins and kelp"
+                ],
+                correctAnswer: 2, // Index C (0-based: 2)
+                category: "Reading Comprehension"
+            },
+            {
+                question: "Which tense dominates descriptive writing about scientific realities of nature?",
+                options: [
+                    "A. Past Continuous Tense",
+                    "B. Simple Present Tense",
+                    "C. Simple Past Tense",
+                    "D. Future Perfect Tense",
+                    "E. Present Perfect Tense"
+                ],
+                correctAnswer: 1, // Index B (0-based: 1)
+                category: "Language Feature"
+            },
+            {
+                question: "\"Decomposers such as fungi break down organic waste into minerals.\" What is the appropriate synonym for 'break down'?",
+                options: [
+                    "A. Accumulate",
+                    "B. Preserve",
+                    "C. Decompose",
+                    "D. Assemble",
+                    "E. Solidify"
+                ],
+                correctAnswer: 2, // Index C (0-based: 2)
+                category: "Vocabulary"
+            }
+        ];
+
+        /**
+         * Switches active tab layout styles & dynamic content display.
+         */
+        function switchTab(tabId) {
+            // Update active state
+            activeTab = tabId;
+
+            // Define tabs elements list
+            const tabs = ['tujuan', 'materi', 'evaluasi'];
+
+            tabs.forEach(tab => {
+                const btn = document.getElementById(`tab-${tab}`);
+                const content = document.getElementById(`content-${tab}`);
+
+                if (tab === tabId) {
+                    // Active Styling
+                    btn.classList.add('text-emerald-400', 'bg-emerald-950/40', 'border-emerald-500/20');
+                    btn.classList.remove('text-slate-400', 'hover:text-slate-200');
+                    content.classList.remove('hidden');
+                } else {
+                    // Inactive Styling
+                    btn.classList.remove('text-emerald-400', 'bg-emerald-950/40', 'border-emerald-500/20');
+                    btn.classList.add('text-slate-400', 'hover:text-slate-200');
+                    content.classList.add('hidden');
+                }
+            });
+        }
+
+        /**
+         * Forces the 3D Assemblr viewer iframe to reload.
+         */
+        function reloadIframe() {
+            const iframe = document.getElementById('assemblr-iframe');
+            if (iframe) {
+                iframe.src = iframe.src;
+            }
+        }
+
+        /**
+         * Starts the quiz session, resets values and shows question screen
+         */
+        function startQuiz() {
+            quizActive = true;
+            currentQuestion = 0;
+            selectedAnswers = Array(10).fill(null);
+            
+            document.getElementById('quiz-intro').classList.add('hidden');
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-active').classList.remove('hidden');
+            
+            loadQuestion();
+        }
+
+        /**
+         * Loads and displays the active question, state, and option cards.
+         */
+        function loadQuestion() {
+            const qData = questions[currentQuestion];
+            
+            // Text values updates
+            document.getElementById('question-index-label').innerText = `Pertanyaan ${currentQuestion + 1} Dari 10`;
+            document.getElementById('category-badge').innerText = qData.category;
+            document.getElementById('question-text').innerText = qData.question;
+            
+            // Progress Bar update
+            const progressPct = ((currentQuestion + 1) / 10) * 100;
+            document.getElementById('quiz-progress-bar').style.width = `${progressPct}%`;
+
+            // Build Options DOM Elements
+            const container = document.getElementById('options-container');
+            container.innerHTML = '';
+
+            qData.options.forEach((option, idx) => {
+                const isSelected = selectedAnswers[currentQuestion] === idx;
+                
+                // Create Option Card Wrapper
+                const optionCard = document.createElement('div');
+                optionCard.className = `p-3.5 rounded-xl border cursor-pointer transition-all duration-200 flex items-center justify-between text-xs sm:text-sm ${
+                    isSelected 
+                    ? 'bg-emerald-950/60 border-emerald-400 text-emerald-200 shadow-md shadow-emerald-500/5' 
+                    : 'bg-slate-950/20 border-slate-800 hover:border-slate-700/80 hover:bg-slate-950/40 text-slate-300'
+                }`;
+                optionCard.setAttribute('onclick', `selectOption(${idx})`);
+
+                // Text Left
+                const textSpan = document.createElement('span');
+                textSpan.className = 'font-medium leading-relaxed';
+                textSpan.innerText = option;
+
+                // Status Icon Right
+                const iconContainer = document.createElement('div');
+                iconContainer.className = `w-5 h-5 rounded-full border flex items-center justify-center shrink-0 ${
+                    isSelected ? 'border-emerald-400 bg-emerald-500 text-slate-950' : 'border-slate-700 bg-transparent'
+                }`;
+                
+                if (isSelected) {
+                    iconContainer.innerHTML = '<i class="fa-solid fa-check text-[10px] font-bold"></i>';
+                }
+
+                optionCard.appendChild(textSpan);
+                optionCard.appendChild(iconContainer);
+                container.appendChild(optionCard);
+            });
+
+            // Adjust navigation control labels & states
+            const prevBtn = document.getElementById('btn-prev');
+            prevBtn.disabled = currentQuestion === 0;
+
+            const nextBtnText = document.getElementById('btn-next-text');
+            const nextBtnIcon = document.getElementById('btn-next-icon');
+            
+            if (currentQuestion === 9) {
+                nextBtnText.innerText = "Selesai";
+                nextBtnIcon.className = "fa-solid fa-flag-checkered ml-1";
+            } else {
+                nextBtnText.innerText = "Lanjut";
+                nextBtnIcon.className = "fa-solid fa-chevron-right";
+            }
+        }
+
+        /**
+         * Sets choice in state array for active question index.
+         */
+        function selectOption(optionIndex) {
+            selectedAnswers[currentQuestion] = optionIndex;
+            loadQuestion();
+        }
+
+        /**
+         * Step backward in the question chain.
+         */
+        function prevQuestion() {
+            if (currentQuestion > 0) {
+                currentQuestion--;
+                loadQuestion();
+            }
+        }
+
+        /**
+         * Step forward in the question chain or trigger complete actions if final.
+         */
+        function nextQuestion() {
+            // Mandate option selection before forwarding
+            if (selectedAnswers[currentQuestion] === null) {
+                // Show floating error banner (No system alert)
+                showToastMessage("Harap pilih salah satu jawaban terlebih dahulu.");
+                return;
+            }
+
+            if (currentQuestion < 9) {
+                currentQuestion++;
+                loadQuestion();
+            } else {
+                completeQuiz();
+            }
+        }
+
+        /**
+         * Generates custom UI feedback toasts for elegant notifications.
+         */
+        function showToastMessage(text) {
+            // Check for previous element to destroy duplicate warnings
+            const oldToast = document.getElementById('custom-toast-alert');
+            if (oldToast) oldToast.remove();
+
+            const toast = document.createElement('div');
+            toast.id = 'custom-toast-alert';
+            toast.className = 'fixed bottom-4 left-1/2 -translate-x-1/2 z-[100] px-4 py-3 bg-amber-500 text-slate-950 text-xs font-semibold rounded-xl shadow-lg flex items-center gap-2 animate-bounce';
+            toast.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> <span>${text}</span>`;
+            document.body.appendChild(toast);
+
+            setTimeout(() => {
+                if (toast) toast.remove();
+            }, 3000);
+        }
+
+        /**
+         * Evaluates submitted answers array and transition views to dynamic results.
+         */
+        function completeQuiz() {
+            quizActive = false;
+            let correctCount = 0;
+
+            questions.forEach((q, index) => {
+                if (selectedAnswers[index] === q.correctAnswer) {
+                    correctCount++;
+                }
+            });
+
+            const score = Math.round((correctCount / 10) * 100);
+            const wrongCount = 10 - correctCount;
+            const passed = score >= 75;
+
+            // DOM updates
+            document.getElementById('quiz-active').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+
+            document.getElementById('result-score-percent').innerText = `${score}%`;
+            document.getElementById('stat-correct').innerText = correctCount;
+            document.getElementById('stat-wrong').innerText = wrongCount;
+
+            // SVG Circumference dash calculation offset (radius=40, circumference=251.2)
+            const strokeOffset = 251.2 - (251.2 * score) / 100;
+            document.getElementById('result-svg-dash').style.strokeDashoffset = strokeOffset;
+
+            // Display customization
+            const statusLabel = document.getElementById('stat-status');
+            const resultTitle = document.getElementById('result-title');
+            const resultFeedback = document.getElementById('result-feedback');
+
+            if (passed) {
+                statusLabel.innerText = "LULUS";
+                statusLabel.className = "block text-emerald-400 font-bold text-lg";
+                resultTitle.innerText = "Lulus Kriteria Belajar!";
+                resultFeedback.innerText = "Luar biasa! Kamu berhasil menguasai seluruh konsep Descriptive Text tentang ekosistem dengan nilai sangat baik.";
+            } else {
+                statusLabel.innerText = "BELUM LULUS";
+                statusLabel.className = "block text-rose-400 font-bold text-lg";
+                resultTitle.innerText = "Coba Lagi Yuk!";
+                resultFeedback.innerText = "Kamu hampir lulus kriteria penguasaan materi (75%). Pelajari kembali teks deskripsi dan silakan ulangi evaluasi.";
+            }
+        }
+
+        /**
+         * Restart system variables to pristine start state.
+         */
+        function retryQuiz() {
+            startQuiz();
+        }
+    </script>
+</body>
+</html>
